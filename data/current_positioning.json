@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "as_of_utc": "2026-12-03T06:55:17+00:00",
+  "as_of_utc": "2026-12-04T14:39:03+00:00",
   "modes": {
     "A": {
       "currently_held": {
@@ -50,47 +50,47 @@
         ]
       },
       "live_snapshot": {
-        "as_of_date": "2026-12-02",
+        "as_of_date": "2026-12-04",
         "rankings": [
           {
             "ticker": "GLD",
-            "price": 335.41,
-            "roc_12m": -0.133845,
-            "sma_200": 401.3477,
-            "distance_pct": -0.164291,
+            "price": 341.3001,
+            "roc_12m": -0.118384,
+            "sma_200": 400.1791,
+            "distance_pct": -0.147132,
             "above_200dma": false,
             "eligible": false,
             "rank": 0
           },
           {
             "ticker": "SPY",
-            "price": 738.86,
-            "roc_12m": 0.095816,
-            "sma_200": 731.8848,
-            "distance_pct": 0.00953,
+            "price": 735.0,
+            "roc_12m": 0.085535,
+            "sma_200": 732.455,
+            "distance_pct": 0.003475,
             "above_200dma": true,
             "eligible": true,
-            "rank": 2
+            "rank": 1
           },
           {
             "ticker": "TLT",
-            "price": 79.8,
-            "roc_12m": -0.062562,
-            "sma_200": 82.465,
-            "distance_pct": -0.032317,
+            "price": 80.47,
+            "roc_12m": -0.052237,
+            "sma_200": 82.4015,
+            "distance_pct": -0.02344,
             "above_200dma": false,
             "eligible": false,
             "rank": 0
           },
           {
             "ticker": "DBC",
-            "price": 30.2,
-            "roc_12m": 0.356056,
-            "sma_200": 29.9333,
-            "distance_pct": 0.00891,
-            "above_200dma": true,
-            "eligible": true,
-            "rank": 1
+            "price": 29.61,
+            "roc_12m": 0.319817,
+            "sma_200": 29.988,
+            "distance_pct": -0.012603,
+            "above_200dma": false,
+            "eligible": false,
+            "rank": 0
           }
         ]
       }
@@ -110,7 +110,7 @@
           },
           {
             "ticker": "SPY",
-            "weight": 0.20319488439049924,
+            "weight": 0.20319488550588555,
             "roc_12m": 0.084047,
             "above_200dma": true,
             "eligible": true,
@@ -134,7 +134,7 @@
           },
           {
             "ticker": "CASH",
-            "weight": 0.7968051156095007,
+            "weight": 0.7968051144941144,
             "roc_12m": null,
             "above_200dma": null,
             "eligible": false,
@@ -149,54 +149,54 @@
         "leader_trend_strength": 0.9051
       },
       "live_snapshot": {
-        "as_of_date": "2026-12-02",
+        "as_of_date": "2026-12-04",
         "rankings": [
           {
             "ticker": "GLD",
-            "price": 335.41,
-            "roc_12m": -0.133845,
-            "sma_200": 401.3477,
-            "distance_pct": -0.164291,
+            "price": 341.3001,
+            "roc_12m": -0.118384,
+            "sma_200": 400.1791,
+            "distance_pct": -0.147132,
             "above_200dma": false,
             "eligible": false,
             "rank": 0
           },
           {
             "ticker": "SPY",
-            "price": 738.86,
-            "roc_12m": 0.095816,
-            "sma_200": 731.8848,
-            "distance_pct": 0.00953,
+            "price": 735.0,
+            "roc_12m": 0.085535,
+            "sma_200": 732.455,
+            "distance_pct": 0.003475,
             "above_200dma": true,
             "eligible": true,
-            "rank": 2
+            "rank": 1
           },
           {
             "ticker": "TLT",
-            "price": 79.8,
-            "roc_12m": -0.062562,
-            "sma_200": 82.465,
-            "distance_pct": -0.032317,
+            "price": 80.47,
+            "roc_12m": -0.052237,
+            "sma_200": 82.4015,
+            "distance_pct": -0.02344,
             "above_200dma": false,
             "eligible": false,
             "rank": 0
           },
           {
             "ticker": "DBC",
-            "price": 30.2,
-            "roc_12m": 0.356056,
-            "sma_200": 29.9333,
-            "distance_pct": 0.00891,
-            "above_200dma": true,
-            "eligible": true,
-            "rank": 1
+            "price": 29.61,
+            "roc_12m": 0.319817,
+            "sma_200": 29.988,
+            "distance_pct": -0.012603,
+            "above_200dma": false,
+            "eligible": false,
+            "rank": 0
           }
         ],
-        "breadth": 50.0,
-        "momentum_strength": 56.484,
-        "leader_trend_strength": 3.688,
-        "composite_score": 36.724,
-        "allocation_target": 0.6172
+        "breadth": 25.0,
+        "momentum_strength": 21.3837,
+        "leader_trend_strength": 1.39,
+        "composite_score": 15.9246,
+        "allocation_target": 0.4092
       }
     }
   }
